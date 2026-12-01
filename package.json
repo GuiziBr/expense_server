@@ -30,11 +30,11 @@
 		"postinstall": "prisma generate"
 	},
 	"dependencies": {
-		"@nestjs/common": "^12.6.0",
+		"@nestjs/common": "^12.6.3",
 		"@nestjs/config": "^12.1.1",
-		"@nestjs/core": "^12.6.0",
+		"@nestjs/core": "^12.6.3",
 		"@nestjs/jwt": "^12.0.5",
-		"@nestjs/platform-express": "^12.6.0",
+		"@nestjs/platform-express": "^12.6.3",
 		"@prisma/adapter-pg": "^7.10.1",
 		"@prisma/client": "^7.10.1",
 		"bcrypt": "^6.0.0",
@@ -46,15 +46,15 @@
 		"zod-validation-error": "^5.0.0"
 	},
 	"devDependencies": {
-		"@biomejs/biome": "^2.6.8",
+		"@biomejs/biome": "^2.6.9",
 		"@faker-js/faker": "^10.4.0",
 		"@nestjs/cli": "^12.0.15",
-		"@nestjs/schematics": "^12.0.16",
-		"@nestjs/testing": "^12.6.0",
+		"@nestjs/schematics": "^12.0.17",
+		"@nestjs/testing": "^12.6.3",
 		"@types/bcrypt": "^6.0.0",
 		"@types/express": "^5.0.6",
-		"@types/node": "^26.6.6",
-		"@vitest/coverage-v8": "^5.1.1",
+		"@types/node": "^26.6.11",
+		"@vitest/coverage-v8": "^5.1.2",
 		"dotenv": "^18.0.10",
 		"prisma": "^7.10.1",
 		"source-map-support": "^0.5.21",
@@ -64,7 +64,7 @@
 		"typescript": "^6.0.3",
 		"ultracite": "^8.3.1",
 		"unplugin-swc": "^2.0.0",
-		"vitest": "^5.1.0"
+		"vitest": "^5.1.2"
 	},
 	"engines": {
 		"node": ">=24.15"
